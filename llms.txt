@@ -1,0 +1,19 @@
+# Zudio-style Retail SOP Guide
+
+> Independent educational guide, not official Zudio material.
+
+- [Home](https://www.example.com/)
+- [Opening](https://www.example.com/store-opening.html)
+- [Closing](https://www.example.com/store-closing.html)
+- [Merchandising](https://www.example.com/visual-merchandising.html)
+- [Receiving](https://www.example.com/inventory-receiving.html)
+- [Replenishment](https://www.example.com/replenishment.html)
+- [Billing](https://www.example.com/billing.html)
+- [Service](https://www.example.com/customer-service.html)
+- [Trial rooms](https://www.example.com/trial-room.html)
+- [Exchanges](https://www.example.com/returns.html)
+- [Loss control](https://www.example.com/loss-prevention.html)
+- [Training](https://www.example.com/hr-training.html)
+- [Safety](https://www.example.com/housekeeping-safety.html)
+- [KPIs](https://www.example.com/kpi.html)
+- [About and FAQ](https://www.example.com/about.html)

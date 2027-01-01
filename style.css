@@ -1,0 +1,14 @@
+:root{--ink:#151a33;--denim:#28398c;--tag:#ffd23f;--bg:#fff;--soft:#eef0f7;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--ink:#eceef8;--denim:#aab8ff;--bg:#12152a;--soft:#1e2340}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1.1rem/1.65 "Source Sans 3",system-ui,sans-serif}
+h1,h2,.brand,.index a{font-family:Archivo,system-ui,sans-serif;line-height:1.15}h1{font-size:clamp(2rem,6vw,3.6rem);font-weight:800;text-wrap:balance}a{color:var(--denim)}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;padding:1rem 5vw;border-bottom:4px solid var(--denim)}.brand{font-weight:800;text-decoration:none}
+nav{width:100%}nav ul{display:flex;flex-wrap:wrap;gap:.25rem 1rem;list-style:none;padding:0;margin:0;font-size:.95rem}[aria-current]{background:var(--tag);color:#151a33}
+main{max-width:52rem;margin:auto;padding:1rem 5vw 3rem}.answer{font-size:1.3rem;border-left:6px solid var(--tag);padding-left:1rem}
+.tag{display:inline-block;background:var(--tag);color:#151a33;font-weight:600;padding:.6rem 1.2rem .6rem 2.4rem;clip-path:polygon(1.4rem 0,100% 0,100% 100%,1.4rem 100%,0 50%)}
+.check{padding-left:1.4rem}.check li{padding:.5rem 0;border-bottom:1px solid var(--soft)}input[type=checkbox]{width:1.2rem;height:1.2rem;accent-color:var(--denim)}input:checked+span{text-decoration:line-through;opacity:.65}
+button,input[type=search]{font:inherit;padding:.6rem 1rem;border:2px solid var(--denim);border-radius:6px;background:var(--bg);color:var(--ink)}input[type=search]{width:100%}
+.index{list-style:none;padding:0}.index li{padding:1rem 0;border-bottom:2px dashed var(--denim)}.index a{font-size:1.35rem;font-weight:600}.index p{margin:.25rem 0}
+details{background:var(--soft);padding:1rem;margin:.5rem 0}summary{cursor:pointer;font-weight:600}.pager{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+footer{padding:2rem 5vw;background:var(--soft);font-size:.9rem}:focus-visible{outline:3px solid #e8590c;outline-offset:2px}.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--bg)}#menu{display:none}
+@media(max-width:700px){.js #menu{display:block}.js nav{display:none}.js nav.open{display:block}nav ul{flex-direction:column}}
